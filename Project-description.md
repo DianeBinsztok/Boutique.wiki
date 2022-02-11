@@ -1,1 +1,1 @@
-Sweeets! is a sweets online shop, selling mostly chocolates and cookies.
+Sweets! is a sweets online shop, selling mostly chocolates and cookies.
