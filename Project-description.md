@@ -1,0 +1,1 @@
+This is a sweets online shop, selling mostly chocolates and cookies.
